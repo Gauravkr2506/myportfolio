@@ -1,7 +1,7 @@
 {
   "name": "myportfolio",
   "homepage": "https://gauravkr2506.github.io/myportfolio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "scripts": {
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build",
