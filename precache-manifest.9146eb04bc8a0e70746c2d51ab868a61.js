@@ -1,6 +1,6 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "85caf475d3239f6dd4952cdaf6b28d23",
+    "revision": "79633e97345e9f5d24fddb63332a622f",
     "url": "/myportfolio/index.html"
   },
   {
