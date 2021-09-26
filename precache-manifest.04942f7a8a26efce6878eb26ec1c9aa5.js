@@ -1,23 +1,23 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "563db933f13dd3ded7e2726fc20eead5",
+    "revision": "569a262fd41ea35efbd57e2520eea4b7",
     "url": "/myportfolio/index.html"
   },
   {
-    "revision": "44456ac978f970ee91b7",
-    "url": "/myportfolio/static/css/main.af4d1869.chunk.css"
+    "revision": "63d8ecc8b13489be7d4b",
+    "url": "/myportfolio/static/css/main.78b8ad20.chunk.css"
   },
   {
-    "revision": "7aad7e5c84d98d6e8f4e",
-    "url": "/myportfolio/static/js/2.372c1acf.chunk.js"
+    "revision": "ca18d0b98033bfe082bc",
+    "url": "/myportfolio/static/js/2.e72b59d3.chunk.js"
   },
   {
-    "revision": "a2e233b5f4a7bf8c8dc6b87374c13f0f",
-    "url": "/myportfolio/static/js/2.372c1acf.chunk.js.LICENSE.txt"
+    "revision": "3f39315339f790f80d4acd6d69c10fb8",
+    "url": "/myportfolio/static/js/2.e72b59d3.chunk.js.LICENSE.txt"
   },
   {
-    "revision": "44456ac978f970ee91b7",
-    "url": "/myportfolio/static/js/main.47dc7143.chunk.js"
+    "revision": "63d8ecc8b13489be7d4b",
+    "url": "/myportfolio/static/js/main.ae9f53aa.chunk.js"
   },
   {
     "revision": "da2e02db1e870a8bb8e5",

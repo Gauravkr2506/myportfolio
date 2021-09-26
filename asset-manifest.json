@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/myportfolio/static/css/main.af4d1869.chunk.css",
-    "main.js": "/myportfolio/static/js/main.47dc7143.chunk.js",
-    "main.js.map": "/myportfolio/static/js/main.47dc7143.chunk.js.map",
+    "main.css": "/myportfolio/static/css/main.78b8ad20.chunk.css",
+    "main.js": "/myportfolio/static/js/main.ae9f53aa.chunk.js",
+    "main.js.map": "/myportfolio/static/js/main.ae9f53aa.chunk.js.map",
     "runtime-main.js": "/myportfolio/static/js/runtime-main.b5f0a273.js",
     "runtime-main.js.map": "/myportfolio/static/js/runtime-main.b5f0a273.js.map",
-    "static/js/2.372c1acf.chunk.js": "/myportfolio/static/js/2.372c1acf.chunk.js",
-    "static/js/2.372c1acf.chunk.js.map": "/myportfolio/static/js/2.372c1acf.chunk.js.map",
+    "static/js/2.e72b59d3.chunk.js": "/myportfolio/static/js/2.e72b59d3.chunk.js",
+    "static/js/2.e72b59d3.chunk.js.map": "/myportfolio/static/js/2.e72b59d3.chunk.js.map",
     "index.html": "/myportfolio/index.html",
-    "precache-manifest.4e1781fbb273afa50cdf9a855fd55786.js": "/myportfolio/precache-manifest.4e1781fbb273afa50cdf9a855fd55786.js",
+    "precache-manifest.04942f7a8a26efce6878eb26ec1c9aa5.js": "/myportfolio/precache-manifest.04942f7a8a26efce6878eb26ec1c9aa5.js",
     "service-worker.js": "/myportfolio/service-worker.js",
-    "static/css/main.af4d1869.chunk.css.map": "/myportfolio/static/css/main.af4d1869.chunk.css.map",
-    "static/js/2.372c1acf.chunk.js.LICENSE.txt": "/myportfolio/static/js/2.372c1acf.chunk.js.LICENSE.txt",
+    "static/css/main.78b8ad20.chunk.css.map": "/myportfolio/static/css/main.78b8ad20.chunk.css.map",
+    "static/js/2.e72b59d3.chunk.js.LICENSE.txt": "/myportfolio/static/js/2.e72b59d3.chunk.js.LICENSE.txt",
     "static/media/index.css": "/myportfolio/static/media/Montserrat-Regular.ee653992.ttf",
     "static/media/aktu.png": "/myportfolio/static/media/aktu.5d7dfab9.png",
     "static/media/all.css": "/myportfolio/static/media/fa-solid-900.8e4a6dcc.eot",
@@ -23,8 +23,8 @@
   },
   "entrypoints": [
     "static/js/runtime-main.b5f0a273.js",
-    "static/js/2.372c1acf.chunk.js",
-    "static/css/main.af4d1869.chunk.css",
-    "static/js/main.47dc7143.chunk.js"
+    "static/js/2.e72b59d3.chunk.js",
+    "static/css/main.78b8ad20.chunk.css",
+    "static/js/main.ae9f53aa.chunk.js"
   ]
 }
