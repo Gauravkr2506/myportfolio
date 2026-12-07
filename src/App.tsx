@@ -68,7 +68,7 @@ export function App() {
         <section id="projects" aria-labelledby="projects-title">
           <h2 id="projects-title">Projects</h2>
           <p className="intro">
-            Products I built and shipped on my own, with help from AI coding
+            Personal projects I built on my own, with help from AI coding
             tools.
           </p>
 
