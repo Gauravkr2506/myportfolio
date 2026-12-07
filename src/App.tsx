@@ -203,7 +203,7 @@ export function App() {
           <ul className="list">
             {certificates.map((c) => (
               <li key={c.name}>
-                {c.url ? <a href={c.url}>{c.name}</a> : <b>{c.name}</b>}
+                <a href={c.url}>{c.name}</a>
                 <p>{c.by}</p>
               </li>
             ))}

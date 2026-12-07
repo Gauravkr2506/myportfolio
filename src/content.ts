@@ -263,8 +263,7 @@ export const education = {
 
 const udemy = (id: string) => `https://www.udemy.com/certificate/${id}/`;
 
-/** A certificate without a url is shown as plain text. */
-export const certificates: { name: string; by: string; url?: string }[] = [
+export const certificates = [
   {
     name: "Server Side Rendering with React and Redux",
     by: "Stephen Grider, Udemy",
@@ -284,10 +283,6 @@ export const certificates: { name: string; by: string; url?: string }[] = [
     name: "Master the Coding Interview: Data Structures + Algorithms",
     by: "Andrei Neagoie, Udemy",
     url: udemy("UC-6dcd44cc-74de-48cf-b5d7-aa2dc545faa8"),
-  },
-  {
-    name: "React Native Projects",
-    by: "Packt Publishing, Udemy",
   },
   {
     name: "Object-oriented Programming in JavaScript",
