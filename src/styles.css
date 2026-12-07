@@ -542,7 +542,8 @@ section {
   list-style: none;
 }
 
-.list a {
+.list a,
+.list b {
   font-weight: 650;
 }
 

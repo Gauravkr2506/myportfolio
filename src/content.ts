@@ -123,15 +123,8 @@ export const npmPackage = {
 };
 
 const demo = (repo: string) => `https://gauravkr2506.github.io/${repo}/`;
-const code = (repo: string) => `https://github.com/Gauravkr2506/${repo}`;
 
-/** Set codeOnly when there is no working demo and the link goes to the source. */
-export const earlierProjects: {
-  name: string;
-  description: string;
-  url: string;
-  codeOnly?: boolean;
-}[] = [
+export const earlierProjects = [
   {
     name: "Snake Game",
     description: "Arcade game in React",
@@ -144,7 +137,7 @@ export const earlierProjects: {
   },
   {
     name: "Paddle Ball",
-    description: "Arcade game in plain JavaScript",
+    description: "Arcade game in plain JavaScript (press space to start)",
     url: demo("paddle-ball"),
   },
   {
@@ -153,71 +146,24 @@ export const earlierProjects: {
     url: "https://next-js-blog-app-8og3jtk0y.now.sh/",
   },
   {
-    name: "User List",
-    description: "React list with search, sorting and pagination",
-    url: demo("usersList"),
-  },
-  {
     name: "Infinite Scroll",
     description: "Image feed from the Unsplash API",
     url: demo("InfiniteScrollImages"),
   },
   {
     name: "Joke Teller",
-    description: "A small app that tells jokes",
+    description: "A robot that tells jokes out loud",
     url: demo("JokeTeller"),
   },
   {
     name: "Picture in Picture",
-    description: "Floating video window",
+    description: "Shows your screen in a floating window",
     url: demo("pictureInPicture"),
   },
   {
     name: "Dark and Light Mode",
     description: "Page with a theme switch",
     url: demo("DarkAndLightMode"),
-  },
-  {
-    name: "Quote Generator",
-    description: "Finds quotes to share on Twitter",
-    url: code("quote-generator"),
-    codeOnly: true,
-  },
-  {
-    name: "Quiz App",
-    description: "React and Material UI",
-    url: code("material-ui-quiz-app"),
-    codeOnly: true,
-  },
-  {
-    name: "SpaceX Launches",
-    description: "Server-rendered React app",
-    url: code("spaceX-Launch"),
-    codeOnly: true,
-  },
-  {
-    name: "News App",
-    description: "Android app in React Native",
-    url: code("news-app"),
-    codeOnly: true,
-  },
-  {
-    name: "Todo List",
-    description: "Android app in React Native",
-    url: code("todoList"),
-    codeOnly: true,
-  },
-  {
-    name: "Love Calculator",
-    description: "Android app in React Native",
-    url: code("love-calculator"),
-    codeOnly: true,
-  },
-  {
-    name: "Valentine Week",
-    description: "Android app in React Native",
-    url: code("valentine-app"),
-    codeOnly: true,
   },
 ];
 
@@ -316,7 +262,8 @@ export const education = {
 
 const udemy = (id: string) => `https://www.udemy.com/certificate/${id}/`;
 
-export const certificates = [
+/** A certificate without a url is shown as plain text. */
+export const certificates: { name: string; by: string; url?: string }[] = [
   {
     name: "Server Side Rendering with React and Redux",
     by: "Stephen Grider, Udemy",
@@ -339,8 +286,7 @@ export const certificates = [
   },
   {
     name: "React Native Projects",
-    by: "Packt Publishing, Coursera",
-    url: "https://www.coursera.org/account/accomplishments/specialization/EB4VJARK8647",
+    by: "Packt Publishing, Udemy",
   },
   {
     name: "Object-oriented Programming in JavaScript",

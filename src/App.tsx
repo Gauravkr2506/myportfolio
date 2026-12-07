@@ -144,10 +144,7 @@ export function App() {
             {earlierProjects.map((p) => (
               <li key={p.name}>
                 <a href={p.url}>{p.name}</a>
-                <p>
-                  {p.description}
-                  {p.codeOnly && " (source code)"}
-                </p>
+                <p>{p.description}</p>
               </li>
             ))}
           </ul>
@@ -206,7 +203,7 @@ export function App() {
           <ul className="list">
             {certificates.map((c) => (
               <li key={c.name}>
-                <a href={c.url}>{c.name}</a>
+                {c.url ? <a href={c.url}>{c.name}</a> : <b>{c.name}</b>}
                 <p>{c.by}</p>
               </li>
             ))}
