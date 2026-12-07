@@ -67,12 +67,6 @@ export const moreSites = [
     url: "https://topfreeonline.com/",
   },
   {
-    name: "NowStacks",
-    description:
-      "The home page for my web and Android apps, with reviews, a blog and an admin panel.",
-    url: "https://nowstacks.com/",
-  },
-  {
     name: "NewsEdition",
     description: "A news site with its own editor and publishing tools.",
     url: "https://newsedition.in/",
