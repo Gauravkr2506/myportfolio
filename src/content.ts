@@ -265,9 +265,24 @@ const udemy = (id: string) => `https://www.udemy.com/certificate/${id}/`;
 
 export const certificates = [
   {
+    name: "Pragmatic System Design",
+    by: "Alexey Soshin, Udemy",
+    url: udemy("UC-2f6b6130-629b-4365-88b0-c8bc60f7f87c"),
+  },
+  {
+    name: "Getting started with WebAssembly & Emscripten",
+    by: "Ray Viljoen, Udemy",
+    url: udemy("UC-4420bda8-d5ed-42fc-a61b-9c08bce6f966"),
+  },
+  {
     name: "Server Side Rendering with React and Redux",
     by: "Stephen Grider, Udemy",
     url: udemy("UC-dbcb067a-0318-44dd-83b3-0d839ddb64b0"),
+  },
+  {
+    name: "JavaScript: The Advanced Concepts",
+    by: "Andrei Neagoie, Zero To Mastery",
+    url: "https://drive.google.com/file/d/1_CgJaJD0H8xqDw7uLvVnHD9iELfMiBY3/view",
   },
   {
     name: "Advanced JavaScript",
@@ -276,7 +291,7 @@ export const certificates = [
   },
   {
     name: "Complete React Hooks Course",
-    by: "Hamil Patel, Udemy",
+    by: "Hemil Patel, Udemy",
     url: udemy("UC-241503ea-3c0e-48b1-9a51-b20275bfca66"),
   },
   {
@@ -285,8 +300,23 @@ export const certificates = [
     url: udemy("UC-6dcd44cc-74de-48cf-b5d7-aa2dc545faa8"),
   },
   {
+    name: "React Native Projects",
+    by: "Packt Publishing, Udemy",
+    url: udemy("UC-9d6052c1-f135-496a-b50d-79f200b18ba0"),
+  },
+  {
+    name: "Webpack 5: The Complete Guide For Beginners",
+    by: "Viktor Pyskunov, Udemy",
+    url: udemy("UC-97d5d7ab-8e06-4cd3-80eb-733fe07fd005"),
+  },
+  {
     name: "Object-oriented Programming in JavaScript",
     by: "Mosh Hamedani, Udemy",
     url: udemy("UC-202A303R"),
+  },
+  {
+    name: "HTML5 Essentials for Beginners",
+    by: "Simon Sez IT, Udemy",
+    url: udemy("UC-c439f4c9-13e1-4f38-98e1-ebe47b0dbf2f"),
   },
 ];
