@@ -3,6 +3,7 @@
 export const profile = {
   name: "Gaurav Singh",
   email: "gauravse007@gmail.com",
+  phone: "+91 6262616122",
   linkedin: "https://www.linkedin.com/in/gaurav-singh-359400a8/",
   github: "https://github.com/Gauravkr2506",
   source: "https://github.com/Gauravkr2506/myportfolio",

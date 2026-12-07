@@ -225,12 +225,18 @@ export function App() {
           <div>
             <h2 id="contact-title">Let's talk</h2>
             <p>
-              I'm open to senior frontend and full-stack roles. Email is the
-              quickest way to reach me.
+              I'm open to senior frontend and full-stack roles. Email or call
+              me.
             </p>
             <p className="actions">
               <a className="button" href={`mailto:${profile.email}`}>
                 {profile.email}
+              </a>
+              <a
+                className="button quiet"
+                href={`tel:${profile.phone.replace(/\s/g, "")}`}
+              >
+                {profile.phone}
               </a>
               <a className="button quiet" href={profile.linkedin}>
                 LinkedIn
