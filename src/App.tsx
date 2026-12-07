@@ -41,18 +41,16 @@ export function App() {
             <h1>I build web apps that keep up with you.</h1>
             <p className="lead">
               I'm Gaurav, a senior frontend engineer with nine years in React,
-              Next.js and React Native. My work on now.gg at BlueStacks streams
-              games to the browser, where every bit of delay shows.
+              Next.js and React Native. At BlueStacks I worked on now.gg, which
+              streams games to the browser, where every bit of delay shows.
             </p>
             <p className="actions">
               <a className="button" href={`mailto:${profile.email}`}>
                 Email me
               </a>
-              {profile.resume && (
-                <a className="button quiet" href={profile.resume}>
-                  Resume
-                </a>
-              )}
+              <a className="button quiet" href={asset(profile.resume)}>
+                Resume
+              </a>
               <a className="button quiet" href={profile.linkedin}>
                 LinkedIn
               </a>

@@ -2,12 +2,12 @@
 
 export const profile = {
   name: "Gaurav Singh",
-  email: "gauravkr2506@gmail.com",
+  email: "gauravse007@gmail.com",
   linkedin: "https://www.linkedin.com/in/gaurav-singh-359400a8/",
   github: "https://github.com/Gauravkr2506",
   source: "https://github.com/Gauravkr2506/myportfolio",
-  /** Link to a resume PDF. The Resume button appears once this is filled in. */
-  resume: "",
+  /** A file in public/. Replace the PDF there to update it. */
+  resume: "Gaurav_Singh_Resume.pdf",
 };
 
 export type Project = {
@@ -135,7 +135,7 @@ export const jobs = [
   {
     company: "BlueStacks",
     role: "Senior Member of Technical Staff",
-    dates: "Nov 2021 – Present",
+    dates: "Nov 2021 – Nov 2026",
     place: "Gurgaon",
     points: [
       "Rebuilt the now.gg cloud gaming site from legacy JavaScript in Next.js, which improved load speed and Core Web Vitals.",
