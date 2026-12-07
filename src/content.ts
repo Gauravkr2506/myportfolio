@@ -122,13 +122,103 @@ export const npmPackage = {
   install: "npm install custom-password-generator-latest",
 };
 
-export const experiments = [
-  { name: "Snake", url: "https://gauravkr2506.github.io/snake-game-react/" },
+const demo = (repo: string) => `https://gauravkr2506.github.io/${repo}/`;
+const code = (repo: string) => `https://github.com/Gauravkr2506/${repo}`;
+
+/** Set codeOnly when there is no working demo and the link goes to the source. */
+export const earlierProjects: {
+  name: string;
+  description: string;
+  url: string;
+  codeOnly?: boolean;
+}[] = [
   {
-    name: "Algorithm visualizer",
-    url: "https://gauravkr2506.github.io/algo-visualization/",
+    name: "Snake Game",
+    description: "Arcade game in React",
+    url: demo("snake-game-react"),
   },
-  { name: "Paddle ball", url: "https://gauravkr2506.github.io/paddle-ball/" },
+  {
+    name: "Algorithm Visualizer",
+    description: "Compares sorting and searching algorithms",
+    url: demo("algo-visualization"),
+  },
+  {
+    name: "Paddle Ball",
+    description: "Arcade game in plain JavaScript",
+    url: demo("paddle-ball"),
+  },
+  {
+    name: "Blog App",
+    description: "News blog in Next.js",
+    url: "https://next-js-blog-app-8og3jtk0y.now.sh/",
+  },
+  {
+    name: "User List",
+    description: "React list with search, sorting and pagination",
+    url: demo("usersList"),
+  },
+  {
+    name: "Infinite Scroll",
+    description: "Image feed from the Unsplash API",
+    url: demo("InfiniteScrollImages"),
+  },
+  {
+    name: "Joke Teller",
+    description: "A small app that tells jokes",
+    url: demo("JokeTeller"),
+  },
+  {
+    name: "Picture in Picture",
+    description: "Floating video window",
+    url: demo("pictureInPicture"),
+  },
+  {
+    name: "Dark and Light Mode",
+    description: "Page with a theme switch",
+    url: demo("DarkAndLightMode"),
+  },
+  {
+    name: "Quote Generator",
+    description: "Finds quotes to share on Twitter",
+    url: code("quote-generator"),
+    codeOnly: true,
+  },
+  {
+    name: "Quiz App",
+    description: "React and Material UI",
+    url: code("material-ui-quiz-app"),
+    codeOnly: true,
+  },
+  {
+    name: "SpaceX Launches",
+    description: "Server-rendered React app",
+    url: code("spaceX-Launch"),
+    codeOnly: true,
+  },
+  {
+    name: "News App",
+    description: "Android app in React Native",
+    url: code("news-app"),
+    codeOnly: true,
+  },
+  {
+    name: "Todo List",
+    description: "Android app in React Native",
+    url: code("todoList"),
+    codeOnly: true,
+  },
+  {
+    name: "Love Calculator",
+    description: "Android app in React Native",
+    url: code("love-calculator"),
+    codeOnly: true,
+  },
+  {
+    name: "Valentine Week",
+    description: "Android app in React Native",
+    url: code("valentine-app"),
+    codeOnly: true,
+  },
 ];
 
 export const jobs = [
@@ -138,11 +228,14 @@ export const jobs = [
     dates: "Nov 2021 – Nov 2026",
     place: "Gurgaon",
     points: [
-      "Rebuilt the now.gg cloud gaming site from legacy JavaScript in Next.js, which improved load speed and Core Web Vitals.",
-      "Built the WebRTC connection between players' browsers and cloud-hosted games for low-latency play.",
-      "Built an app that uses LLMs to generate digital assets from text prompts.",
-      "Mentored junior developers.",
+      "Drove frontend engineering initiatives for the now.gg cloud gaming platform, focused on scalable, low-latency and immersive browser-based gaming.",
+      "Re-architected the legacy JavaScript application in Next.js, improving scalability, maintainability, page-load performance and Core Web Vitals.",
+      "Engineered WebRTC-based peer-to-peer connectivity between users and cloud-hosted gaming infrastructure, enabling low-latency real-time gameplay.",
+      "Developed and optimized user-facing features for a global gaming audience, improving responsiveness, usability and accessibility.",
+      "Built an AI-powered app that uses LLMs to generate digital assets from user prompts, integrating frontend and backend services.",
+      "Mentored junior developers and collaborated within agile product teams to deliver performance-driven features.",
     ],
+    stack: "Vanilla JS, HTML, CSS, TypeScript, React, Next.js, Redux, Git, AWS",
   },
   {
     company: "TELUS International",
@@ -150,10 +243,12 @@ export const jobs = [
     dates: "Nov 2019 – Nov 2021",
     place: "Noida",
     points: [
-      "Built React dashboards for managing automation bots, licences, schedules and revenue.",
-      "Built a drag-and-drop report builder so teams could make their own reports.",
-      "Built shared filter components for charts and tables, and the Node.js and PostgreSQL services behind the dashboards.",
+      "Developed enterprise-grade React dashboards for managing bot operations, license administration, scheduling workflows and revenue monitoring.",
+      "Built advanced reporting with drag-and-drop functionality, enabling self-serve report generation and reducing manual reporting effort.",
+      "Designed reusable and scalable filter components for graphs, charts and tables, with single-select and multi-select.",
+      "Built data-driven UI components and backend integrations with Node, Express and PostgreSQL to improve process automation.",
     ],
+    stack: "React, Redux, Node, Express, PostgreSQL, HTML, CSS, Git",
   },
   {
     company: "Healthmug",
@@ -161,9 +256,12 @@ export const jobs = [
     dates: "Aug 2018 – Oct 2019",
     place: "Delhi",
     points: [
-      "Developed the React Native shopping app, which has more than 500,000 installs.",
-      "Built 13 internal React Native apps that track orders from seller to hub to distribution centre.",
+      "Developed and maintained a React Native e-commerce Android app with 500K+ installs.",
+      "Developed 13 process-driven React Native apps to streamline order movement from sellers to hubs and distribution centers.",
+      "Built operational dashboards for inventory and distribution centers, improving visibility across logistics workflows.",
+      "Automated supply chain and fulfillment workflows through mobile and web solutions, improving order-processing turnaround.",
     ],
+    stack: "React Native, React, Redux, Git, SVN",
   },
   {
     company: "InfoSpace Export",
@@ -171,9 +269,13 @@ export const jobs = [
     dates: "Jun 2017 – May 2018",
     place: "Gurgaon",
     points: [
-      "Worked on a real-time online poker platform in a team of 12, including its Ionic mobile app and admin dashboards.",
-      "Automated tournament setup, and translation into more than 20 languages.",
+      "Contributed to a real-time online poker platform with a global user base, as part of a 12-member engineering team.",
+      "Developed a cross-platform mobile app using Ionic 3, improving accessibility and player engagement across devices.",
+      "Built admin dashboards for game monitoring, operations, tournament tracking and player activity analysis.",
+      "Wrote automation scripts for poker tournament creation, significantly reducing manual setup effort.",
+      "Developed a script that translates content from English into 20+ languages.",
     ],
+    stack: "JavaScript, PHP, Ionic 3, React, PostgreSQL, Git",
   },
 ];
 
@@ -194,14 +296,7 @@ export const skills = [
   },
   {
     group: "Backend and data",
-    items: [
-      "Node.js",
-      "Express",
-      "PostgreSQL",
-      "MongoDB",
-      "Firestore",
-      "AWS",
-    ],
+    items: ["Node.js", "Express", "PostgreSQL", "MongoDB", "Firestore", "AWS"],
   },
   {
     group: "Real-time and AI",
@@ -224,18 +319,32 @@ const udemy = (id: string) => `https://www.udemy.com/certificate/${id}/`;
 export const certificates = [
   {
     name: "Server Side Rendering with React and Redux",
+    by: "Stephen Grider, Udemy",
     url: udemy("UC-dbcb067a-0318-44dd-83b3-0d839ddb64b0"),
   },
   {
     name: "Advanced JavaScript",
+    by: "Asim Hussain, Udemy",
     url: udemy("UC-48651dc1-794d-44e0-8782-99326b5a1f9e"),
   },
   {
-    name: "Data Structures and Algorithms",
+    name: "Complete React Hooks Course",
+    by: "Hamil Patel, Udemy",
+    url: udemy("UC-241503ea-3c0e-48b1-9a51-b20275bfca66"),
+  },
+  {
+    name: "Master the Coding Interview: Data Structures + Algorithms",
+    by: "Andrei Neagoie, Udemy",
     url: udemy("UC-6dcd44cc-74de-48cf-b5d7-aa2dc545faa8"),
   },
   {
     name: "React Native Projects",
+    by: "Packt Publishing, Coursera",
     url: "https://www.coursera.org/account/accomplishments/specialization/EB4VJARK8647",
+  },
+  {
+    name: "Object-oriented Programming in JavaScript",
+    by: "Mosh Hamedani, Udemy",
+    url: udemy("UC-202A303R"),
   },
 ];

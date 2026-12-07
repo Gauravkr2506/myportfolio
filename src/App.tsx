@@ -5,7 +5,7 @@ import {
   androidApps,
   certificates,
   education,
-  experiments,
+  earlierProjects,
   jobs,
   moreSites,
   npmPackage,
@@ -26,6 +26,7 @@ export function App() {
       <div className="hero">
         <header className="wrap top">
           <a className="brand" href={asset("")}>
+            <img src={asset("gaurav.webp")} alt="" width="44" height="44" />
             {profile.name}
           </a>
           <nav aria-label="Main">
@@ -68,7 +69,7 @@ export function App() {
           <h2 id="projects-title">Projects</h2>
           <p className="intro">
             Products I built and shipped on my own, with help from AI coding
-            tools. All of them are live.
+            tools.
           </p>
 
           {projects.map((p, i) => (
@@ -138,14 +139,18 @@ export function App() {
             </div>
           </div>
 
-          <p className="experiments">
-            <span>Earlier experiments:</span>
-            {experiments.map((e) => (
-              <a key={e.name} href={e.url}>
-                {e.name}
-              </a>
+          <h3 className="sub">Earlier projects</h3>
+          <ul className="list">
+            {earlierProjects.map((p) => (
+              <li key={p.name}>
+                <a href={p.url}>{p.name}</a>
+                <p>
+                  {p.description}
+                  {p.codeOnly && " (source code)"}
+                </p>
+              </li>
             ))}
-          </p>
+          </ul>
         </section>
 
         <section id="experience" aria-labelledby="experience-title">
@@ -165,6 +170,7 @@ export function App() {
                     <li key={point}>{point}</li>
                   ))}
                 </ul>
+                <p className="stack">{job.stack}</p>
               </div>
             </article>
           ))}
@@ -193,24 +199,30 @@ export function App() {
               <p className="tagline">{education.school}</p>
             </div>
           </article>
-          <article className="job">
-            <h3>Certificates</h3>
-            <ul>
-              {certificates.map((c) => (
-                <li key={c.name}>
-                  <a href={c.url}>{c.name}</a>
-                </li>
-              ))}
-            </ul>
-          </article>
         </section>
 
-        <section id="contact" className="contact" aria-labelledby="contact-title">
+        <section id="certifications" aria-labelledby="certifications-title">
+          <h2 id="certifications-title">Certifications</h2>
+          <ul className="list">
+            {certificates.map((c) => (
+              <li key={c.name}>
+                <a href={c.url}>{c.name}</a>
+                <p>{c.by}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section
+          id="contact"
+          className="contact"
+          aria-labelledby="contact-title"
+        >
           <img
             src={asset("gaurav.webp")}
             alt="Gaurav Singh"
-            width="160"
-            height="160"
+            width="200"
+            height="200"
             loading="lazy"
           />
           <div>
